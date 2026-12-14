@@ -1,0 +1,6 @@
+{
+  "name": "ppt-pro-jj",
+  "version": "1.2.1",
+  "description": "端到端 PPT 制作：说服链倒推 + STYLE_LOCK 视觉锁定 + 安全渲染与 8 项布尔质检闭环。三模式（从零创作 / OOXML 模板精修 / 可复用动效库）。",
+  "license": "MIT"
+}

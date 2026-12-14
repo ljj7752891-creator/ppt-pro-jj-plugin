@@ -1,0 +1,11 @@
+{
+  "name": "ppt-pro-jj",
+  "displayName": "PPT Pro JJ 1.2",
+  "version": "1.2.1",
+  "description": "End-to-end 16:9 & custom-ratio PPT creation, OOXML/Morph-preserving template adaptation, safe PowerPoint rendering QA, and portable reusable animation library.",
+  "suggestedPrompts": [
+    "帮我做一份 16:9 汇报 PPT，先帮我梳理说服骨架与逐页文案",
+    "帮我套用这份 .pptx 模板，保留原模板美术与平滑切换并填入新内容",
+    "效果1：帮我调试一个平滑切换开场动效，先出预览确认后再决定是否保存"
+  ]
+}

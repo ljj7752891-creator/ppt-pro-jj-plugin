@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "vault_dir": "%USERPROFILE%\\Documents\\PPT",
+  "effects_index": "%vault_dir%\\effects.json",
+  "render": {
+    "backend": "auto",
+    "width": 1920,
+    "refuse_if_running": true
+  },
+  "deps": {
+    "auto_install_requires_user_consent": true
+  },
+  "image": {
+    "tool": "auto",
+    "fallback": "html-preview-or-cc0-graded"
+  },
+  "qa": {
+    "checklist_items": 8,
+    "subagent": "auto",
+    "batch_size": 4
+  },
+  "limits": {
+    "fast_track_max_slides": 5,
+    "max_slides_per_pass": 8,
+    "vault_write_requires_confirm": true
+  },
+  "asset_search": {
+    "enabled": false,
+    "providers": ["openverse", "wikimedia"],
+    "max_candidates_per_slide": 5,
+    "min_width": 800,
+    "min_height": 450,
+    "timeout_sec": 15,
+    "require_user_confirm": true
+  }
+}
